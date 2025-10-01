@@ -4,6 +4,8 @@ description: ''
 file: /courses/16-83x-space-systems-engineering-spring-2002-spring-2003/eeb2db6000b63eaa93715bc9eb5863b8_progress_reports.pdf
 file_size: 79354
 file_type: application/pdf
+hide_download: true
+hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

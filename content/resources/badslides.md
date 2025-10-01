@@ -4,6 +4,8 @@ description: These slides contain suggestions on making a successful presentatio
 file: /courses/16-83x-space-systems-engineering-spring-2002-spring-2003/1074476566b372c84b64e5378ccbfee2_badslides.pdf
 file_size: 91530
 file_type: application/pdf
+hide_download: true
+hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

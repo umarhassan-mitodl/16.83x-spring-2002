@@ -4,6 +4,8 @@ description: Student presentation.
 file: /courses/16-83x-space-systems-engineering-spring-2002-spring-2003/e1eacc3227ed63d8a81a888adb12b379_nar_final.pdf
 file_size: 694352
 file_type: application/pdf
+hide_download: true
+hide_download_original: null
 learning_resource_types:
 - Projects
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

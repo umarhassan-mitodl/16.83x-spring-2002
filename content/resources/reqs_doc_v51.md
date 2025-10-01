@@ -5,6 +5,8 @@ description: This student project document is courtesy of Maggie Sullivan, Leah 
 file: /courses/16-83x-space-systems-engineering-spring-2002-spring-2003/aa186f05272a23fa4f49e48ad8eefc17_reqs_doc_v51.pdf
 file_size: 73630
 file_type: application/pdf
+hide_download: true
+hide_download_original: null
 learning_resource_types:
 - Projects
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
