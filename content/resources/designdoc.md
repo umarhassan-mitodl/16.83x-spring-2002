@@ -4,8 +4,6 @@ description: These slides contain suggestions for completing the class project.
 file: /courses/16-83x-space-systems-engineering-spring-2002-spring-2003/50b21afedacf857602a679d7820251e9_designdoc.pdf
 file_size: 60164
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

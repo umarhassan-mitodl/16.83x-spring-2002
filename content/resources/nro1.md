@@ -6,8 +6,6 @@ description: National Reconnaissance Office (NRO) Progress Report. Prof. Miller,
 file: /courses/16-83x-space-systems-engineering-spring-2002-spring-2003/2a80d0feba6e091d96dac07863e5f3a2_nro1.pdf
 file_size: 136980
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Projects
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
